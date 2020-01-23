@@ -8,4 +8,4 @@ turneringar av inloggade users i en databas.
 
 **1/23 V4**
 
-Jag har skissat ER-diagram, skapat fil-mapp strukturen, databasen och gjort logtyp. Det som gick bra idag är att allt lyckades ganska felfritt och att jag har lärt mig hur markdown fungerar. Det som gick dåligt idag är att hade svårt med markdown i början
+Jag har skissat ER-diagram, skapat fil-mapp struktur, databas och gjort logtyp. Databasen består av två tabeller med en många-många kardinalitet. Jag använder även restfull routes i min fil-mapp struktur och routes. Det som gick bra idag är att allt lyckades ganska felfritt och att jag har lärt mig hur markdown fungerar. Det som gick dåligt idag är att hade svårt med markdown i början
