@@ -10,6 +10,6 @@ turneringar av inloggade users i en databas.
 
 Jag har skissat ER-diagram, skapat fil-mapp struktur, databas och gjort logtyp. Databasen består av två tabeller med en många-många kardinalitet. Jag använder även restfull routes i min fil-mapp struktur och routes. Det som gick bra idag är att allt lyckades ganska felfritt och att jag har lärt mig hur markdown fungerar. Det som gick dåligt idag är att hade svårt med markdown i början
 
-**1/30 v5**
+**1/30 V5**
 
 skrivit CSS och förbätrat koden i views, layout.slim och index.slim
