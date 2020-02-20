@@ -13,3 +13,11 @@ Jag har skissat ER-diagram, skapat fil-mapp struktur, databas och gjort logtyp. 
 **1/30 V5**
 
 skrivit CSS och förbätrat koden i views, layout.slim och index.slim
+
+**V6**
+Skrivit validering av registrering samt registrering
+vad som gick dåligt är att tom data i databasen inte är null utan är en tom array (när man hämtar fler än en data)
+
+**v7**
+Flyttat över allt som har med validering och DB att göra till model.rb för att följa MVC
+Det som gick bra är att det var en smidig förflyttning men det tog en större del av lektionen
