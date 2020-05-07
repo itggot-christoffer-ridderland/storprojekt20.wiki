@@ -21,3 +21,21 @@ vad som gick dåligt är att tom data i databasen inte är null utan är en tom 
 **v7**
 Flyttat över allt som har med validering och DB att göra till model.rb för att följa MVC
 Det som gick bra är att det var en smidig förflyttning men det tog en större del av lektionen
+
+**v8**
+Ändrade strukturen för att följa Restless Routes
+
+**v9**
+Fixade buggar som hade med syntaxfel i databas requests angående login. Buggen orsakades av att en nödvändig lista skapades först vid första inloggningsförsöket vilket gjorde den första inloggen omöjlig
+
+**v12**
+Struggles vid första distsnsundervisningslektionen, var inte så produktiv denna dagen
+
+**v13**
+Förbättrade ramverket och ökade hur mycket jag följer Restless, Gjorde även mina helperfunctions mer effektiva och mer dynamiska för att minska andelen funktioner man behöver kalla på
+
+**v16**
+Löste ett problem som helt och hållet förstörde min applikation. Detta berodde på att jag inte hade döpt om mina routes och kallningar i slim filerna men att jag vid tillfället innan döpt om mina slim filer för att följa Restless
+
+**v17**
+Skrev funktion och slim-fil för att skapa turneringar och gjort helperfunktion i model.rb för att hämta och skriva i databasen.
